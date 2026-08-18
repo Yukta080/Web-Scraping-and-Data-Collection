@@ -41,5 +41,4 @@ Books to Scrape
 The project demonstrates how web scraping can automate data collection and convert website information into structured datasets.
 
 ## Author
-
-Your Name
+Yukta Chaudhari
